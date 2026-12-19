@@ -44,4 +44,4 @@ L’essai à 90/10 correspond à une répartition probabiliste. Les 29 appels ve
 
 ## Suppression des ressources Azure
 
-La suppression du point de terminaison a été vérifiée. La suppression du groupe rg-tp-mlops était encore en cours au dernier contrôle.
+La suppression du point de terminaison et du groupe temporaire rg-tp-mlops a été vérifiée.
