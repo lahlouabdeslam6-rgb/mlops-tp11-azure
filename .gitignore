@@ -1,0 +1,12 @@
+data/
+sorties/
+*.db
+*.db-shm
+*.db-wal
+mlruns/
+mlartifacts/
+.venv/
+__pycache__/
+.env
+.azure/
+*.log
