@@ -28,6 +28,8 @@ Les YAML effectivement soumis à Azure se trouvent dans `azure/essai-cloud/`. Le
 
 Cost Management affichait 0,1638 USD avant la fin de la séance. Ce relevé intermédiaire est distinct de l’estimation du scénario de l’énoncé (1,36 USD).
 
+À l’étape A7, le point de terminaison Azure a été créé. Les deux déploiements ont ensuite atteint l’état `Failed`. La commande de lecture des journaux a répondu `There are no logs for this deployment at the moment.` Les essais de prédiction et de routage ont été réalisés en suivant le parcours B ci-dessous.
+
 ## Test local du déploiement bleu/vert
 
 | Essai sur le même point de terminaison local | Résultat |
@@ -39,3 +41,7 @@ Cost Management affichait 0,1638 USD avant la fin de la séance. Ce relevé inte
 | Arrêt | Les deux serveurs de score et le routeur ont été arrêtés |
 
 L’essai à 90/10 correspond à une répartition probabiliste. Les 29 appels verts représentent 14,5 % de cet échantillon.
+
+## Suppression des ressources Azure
+
+La suppression du point de terminaison a été vérifiée. La suppression du groupe rg-tp-mlops était encore en cours au dernier contrôle.
